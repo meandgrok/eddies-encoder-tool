@@ -1,0 +1,50 @@
+{
+  "product": "eddies-encoder",
+  "chip": "CO.TOY-004-EEE",
+  "file": "eddie.teehee",
+  "version": 1,
+  "updated": 1785455437,
+  "link_types": [
+    "relates_to",
+    "aka_of",
+    "from_log_as",
+    "saw_with",
+    "not_the_same_as"
+  ],
+  "entries": [
+    {
+      "kven": "MAP-204",
+      "alts": [
+        "old map"
+      ],
+      "label": "Treasure Map",
+      "matches": [
+        "map"
+      ],
+      "notes": "sample slip: a folded map found in a desk drawer",
+      "type": "object",
+      "created": 1785454033,
+      "modified": 1785454033,
+      "first_occurred": null,
+      "last_occurred": null,
+      "crate": "crate.5A1C0DE0204MAP01"
+    },
+    {
+      "kven": "LAM-317",
+      "alts": [
+        "the lamp keeper"
+      ],
+      "label": "Lamp Keeper",
+      "matches": [
+        "keeper"
+      ],
+      "notes": "sample slip: keeps the desk lamp lit",
+      "type": "person",
+      "created": 1785454100,
+      "modified": 1785454100,
+      "first_occurred": null,
+      "last_occurred": null,
+      "crate": "crate.5A1C0DE0317LAM02"
+    }
+  ]
+}

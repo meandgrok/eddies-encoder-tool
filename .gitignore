@@ -1,0 +1,40 @@
+# Clean export .gitignore (meandgrok)
+.env
+.env*
+*.local
+
+# Secrets and keys
+tokens.json
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Language / build output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Browser profiles
+User Data/
+browser_profile/
+browser-profile/
+
+# Backups, logs, temp
+backups/
+_backups/
+_bak/
+*.bak
+*.orig
+*.log
+tmp/
+temp/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Eddy's Encoder runtime
+.mypi/
+store/

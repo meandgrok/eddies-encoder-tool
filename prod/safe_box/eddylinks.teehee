@@ -1,0 +1,17 @@
+{
+  "product": "eddies-encoder",
+  "chip": "CO.TOY-004-EEE",
+  "file": "eddylinks.teehee",
+  "version": 1,
+  "updated": 1785455437,
+  "links": [
+    {
+      "id": "lnk_demo0001",
+      "from_kven": "LAM-317",
+      "to_kven": "MAP-204",
+      "link_type": "relates_to",
+      "note": "",
+      "created": 1785455437
+    }
+  ]
+}
